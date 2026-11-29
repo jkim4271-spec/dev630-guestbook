@@ -8,7 +8,7 @@ $sql = "CREATE TABLE guestbook (
     entry VARCHAR(8000),
     author VARCHAR(50),
     email VARCHAR(100),
-    date TIMESTAMP
+    date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 )";
 
 if (mysqli_query($db, $sql)) {
