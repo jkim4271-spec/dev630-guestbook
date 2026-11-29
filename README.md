@@ -1,9 +1,13 @@
 # DEV 630 - Week 5 Guestbook
 
 Jo Eun Kim
+
 Westcliff University
+
 DEV 630: Web Programming I
+
 Professor William McConnell
+
 November 28, 2026
 
 ## Project Overview
